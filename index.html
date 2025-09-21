@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คิดถึงเธอมากๆ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Charmonman:wght@400;700&family=Itim&display=swap');
+        body {
+            font-family: 'Itim', cursive;
+        }
+        .handwriting {
+            font-family: 'Charmonman', cursive;
+        }
+        .heart-beat {
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="bg-pink-50">
+    <div id="vanta-bg" class="fixed inset-0 z-0"></div>
+    
+    <div class="relative z-10 min-h-screen flex flex-col items-center justify-center px-4 py-12">
+        <!-- Header -->
+        <header class="text-center mb-12" data-aos="fade-down">
+            <h1 class="text-4xl md:text-5xl font-bold text-pink-600 mb-2 handwriting">คิดถึงเธอมากๆ</h1>
+            <p class="text-lg text-pink-500">จากใจฉันถึงเธอ <i data-feather="heart" class="inline heart-beat text-red-500"></i></p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="w-full max-w-2xl">
+            <!-- Love Letter -->
+            <div class="bg-white bg-opacity-90 rounded-xl shadow-lg p-6 mb-8" data-aos="fade-up">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 rounded-full bg-pink-200 flex items-center justify-center mr-4">
+                        <i data-feather="mail" class="text-pink-600"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-pink-700">จดหมายรัก</h2>
+                </div>
+                <div class="text-gray-700 text-lg leading-relaxed">
+                    <p class="mb-4">สวัสดี Alin ที่รักของฉัน,</p>
+                    <p class="mb-4">ทุกๆ วันที่เราไม่ได้เจอกัน ฉันคิดถึงเธอมากกว่ากว่าที่เธอจะจินตนาการได้เลยนะ</p>
+                    <p class="mb-4">แม้ว่าเราจะอยู่ไกลกัน แต่ใจของฉันอยู่กับเธอเสมอ <i data-feather="heart" class="inline text-red-400"></i></p>
+                    <p class="mb-4">รอวันที่เราจะได้เจอกันอีกครั้งนะ ฉันสัญญาว่าจะกอดเธอให้แน่นที่สุด!</p>
+                    <p>รักเธอมากๆ,</p>
+                    <p class="handwriting text-xl text-pink-600 mt-2">จากคนที่รัก Alin มากที่สุด</p>
+                </div>
+            </div>
+
+            <!-- Photo Gallery -->
+            <div class="bg-white bg-opacity-90 rounded-xl shadow-lg p-6 mb-8" data-aos="fade-up">
+                <h2 class="text-2xl font-bold text-pink-700 mb-4">รูปภาพโปรดของคุณ Alin</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="rounded-lg overflow-hidden shadow-md transform hover:scale-105 transition duration-300">
+                        <img src="img1.jpeg" alt="Memory 1" class="w-full h-40 object-cover">
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-md transform hover:scale-105 transition duration-300">
+                        <img src="img2.jpeg" alt="Memory 2" class="w-full h-40 object-cover">
+                    </div>
+                    <div class="rounded-lg overflow-hidden shadow-md transform hover:scale-105 transition duration-300">
+                        <img src="img3.jpeg" alt="Memory 3" class="w-full h-40 object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Countdown -->
+            <div class="bg-white bg-opacity-90 rounded-xl shadow-lg p-6 mb-8" data-aos="fade-up">
+                <h2 class="text-2xl font-bold text-pink-700 mb-4">นับถอยหลังวันที่เจอกัน</h2>
+                <div class="grid grid-cols-4 gap-2 text-center">
+                    <div class="bg-pink-100 rounded-lg p-3">
+                        <div class="text-3xl font-bold text-pink-600" id="days">00</div>
+                        <div class="text-sm text-pink-500">วัน</div>
+                    </div>
+                    <div class="bg-pink-100 rounded-lg p-3">
+                        <div class="text-3xl font-bold text-pink-600" id="hours">00</div>
+                        <div class="text-sm text-pink-500">ชั่วโมง</div>
+                    </div>
+                    <div class="bg-pink-100 rounded-lg p-3">
+                        <div class="text-3xl font-bold text-pink-600" id="minutes">00</div>
+                        <div class="text-sm text-pink-500">นาที</div>
+                    </div>
+                    <div class="bg-pink-100 rounded-lg p-3">
+                        <div class="text-3xl font-bold text-pink-600" id="seconds">00</div>
+                        <div class="text-sm text-pink-500">วินาที</div>
+                    </div>
+                </div>
+                <p class="text-center mt-4 text-pink-600">รอคอยที่จะได้เจอเธออีกครั้ง!</p>
+            </div>
+
+            <!-- Love Button -->
+            <div class="text-center" data-aos="zoom-in">
+                <button id="loveButton" class="bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transform hover:scale-110 transition duration-300 flex items-center mx-auto">
+                    <i data-feather="heart" class="mr-2"></i> กดถ้าคิดถึงฉัน!
+                </button>
+                <p id="loveMessage" class="hidden mt-4 text-pink-600 font-bold text-xl handwriting">ฉันก็คิดถึงเธอเหมือนกันนะ <i data-feather="heart" class="inline text-red-500"></i></p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="mt-12 text-center text-pink-500 text-sm" data-aos="fade-up">
+            <p>สร้างด้วยความรักจากใจ  ♥</p>
+            <p class="mt-1">ทุกๆ วันคือวันที่ฉันคิดถึงเธอ</p>
+        </footer>
+    </div>
+
+    <script>
+        AOS.init();
+        feather.replace();
+        
+        // Vanta.js background
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0xff69b4,
+            backgroundColor: 0xfff0f5,
+            size: 0.80
+        });
+
+        // Countdown timer (set to next month as example)
+        const countdownDate = new Date();
+        countdownDate.setDate(countdownDate.getDate() + 25);
+        
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = countdownDate - now;
+            
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').innerHTML = days.toString().padStart(2, '0');
+            document.getElementById('hours').innerHTML = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').innerHTML = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').innerHTML = seconds.toString().padStart(2, '0');
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // Love button interaction
+        document.getElementById('loveButton').addEventListener('click', function() {
+            this.classList.add('animate-ping');
+            setTimeout(() => {
+                this.classList.remove('animate-ping');
+                document.getElementById('loveMessage').classList.remove('hidden');
+                
+                // Create floating hearts
+                for (let i = 0; i < 10; i++) {
+                    createFloatingHeart();
+                }
+            }, 500);
+        });
+
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '<i data-feather="heart" class="text-pink-500"></i>';
+            feather.replace();
+            
+            heart.className = 'absolute text-2xl opacity-70';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.top = '100vh';
+            heart.style.transform = `scale(${Math.random() * 0.5 + 0.5})`;
+            
+            document.body.appendChild(heart);
+            
+            const animation = heart.animate([
+                { top: '100vh', opacity: 0.7 },
+                { top: '-10vh', opacity: 0 }
+            ], {
+                duration: Math.random() * 3000 + 2000,
+                easing: 'cubic-bezier(0.4, 0, 0.2, 1)'
+            });
+            
+            animation.onfinish = () => heart.remove();
+        }
+    </script>
+</body>
+</html>
